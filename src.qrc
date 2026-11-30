@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>cubeBox.fs</file>
+        <file>cubeBox.vs</file>
+    </qresource>
+</RCC>

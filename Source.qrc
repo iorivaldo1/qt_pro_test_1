@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/shader">
+        <file>4.1.texture.fs</file>
+        <file>4.1.texture.vs</file>
+    </qresource>
+    <qresource prefix="/jpg">
+        <file>container.jpg</file>
+    </qresource>
+</RCC>
